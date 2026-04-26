@@ -62,7 +62,7 @@ function Navbar({ page, setPage }) {
         <motion.div className="flex items-center gap-3 cursor-pointer" onClick={() => setPage("Home")} whileHover={{ scale: 1.02 }}>
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-lg">🌱</div>
           <div>
-            <div className="text-white font-bold text-sm leading-tight">बाल श्रम उन्मूलन</div>
+            <div className="text-white font-bold text-sm leading-tight">CHILD SAFETY MISSION</div>
             <div className="text-amber-400/80 text-[10px] uppercase tracking-widest">Child Labour Eradication</div>
           </div>
         </motion.div>
@@ -108,16 +108,10 @@ function Footer() {
     <footer className="bg-[#060a14] border-t border-white/10 mt-20 py-10 px-6">
       <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
         <div>
-          <div className="text-amber-400 font-bold text-lg mb-2">बाल श्रम उन्मूलन</div>
+          <div className="text-amber-400 font-bold text-lg mb-2">CHILD SAFETY MISSION</div>
           <p className="text-white/40 text-sm leading-relaxed">A system approach to eradicate child labour through education, family support, and community engagement.</p>
         </div>
         <div>
-          <div className="text-white/60 font-semibold mb-3">Quick Links</div>
-          <div className="flex flex-col gap-1">
-            {["Home", "Student Admission", "School Data", "Family Data"].map(l => (
-              <span key={l} className="text-white/30 text-sm hover:text-amber-400 cursor-pointer transition-colors">{l}</span>
-            ))}
-          </div>
         </div>
         <div>
           <div className="text-white/60 font-semibold mb-3">Connect</div>
